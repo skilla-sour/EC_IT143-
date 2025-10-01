@@ -1,0 +1,1 @@
+This answer will require data from both fastfood_nutrition (for item, calories) and restaurant_locations (for city, state).

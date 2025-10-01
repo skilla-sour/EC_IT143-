@@ -1,0 +1,1 @@
+“Which fast food items have more than 700 calories, and in which cities are those restaurants located?”
